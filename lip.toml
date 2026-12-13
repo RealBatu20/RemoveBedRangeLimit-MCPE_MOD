@@ -1,0 +1,17 @@
+format = 4
+id = "github.com/RealBatu20/RemoveBedRangeLimit-MCPE_MOD"
+version = "1.1.1"
+
+[info]
+name = "RemoveBedRangeLimit"
+description = "Removes the \"Bed is too far away\" range limit on Minecraft Bedrock, so a bed can be used from any distance."
+tags = ["utility", "game-mechanics"]
+logo = "https://raw.githubusercontent.com/RealBatu20/RemoveBedRangeLimit-MCPE_MOD/refs/heads/main/assets/icon.png"
+
+[[variants.""]]
+side = "client"
+platform = "android-arm64"
+
+[[variants."".assets]]
+type = "mcmod"
+urls = ["https://{{id}}/releases/download/v{{version}}/RemoveBedRangeLimit-{{version}}.mcmod"]
